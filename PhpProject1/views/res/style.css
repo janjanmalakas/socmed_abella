@@ -1,0 +1,202 @@
+body{
+    font-family: 'Calibri';
+    background-image: url('https://plus.unsplash.com/premium_photo-1661952337889-92146d184459?q=80&w=880&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');
+    margin: 0px;
+    padding: 0px;
+    background-size: cover;
+}
+.reg-form{
+    background-image: url('https://images.unsplash.com/photo-1543857778-c4a1a3e0b2eb?q=80&w=710&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');
+    width: 25%;
+    padding: 2em;
+    margin: 1em auto;
+    border-radius: 50px;
+    box-shadow: 2px 2px 5px 2px #11666677;
+}
+input{
+    width: 95%;
+    margin: .8em auto;
+    margin-top: 0em;
+    padding: .5em .2em;
+    outline-color: #337777;
+}
+label{
+    font-size: .8em;
+    color: blue;
+}
+input[type='submit']{
+    width: 97.7%;
+    background-color: #ee6666;
+    color: #fffefe;
+    outline: none;
+    border: none;
+    padding: .8em .2em;
+    border-radius: 2px;
+}    
+input[type='submit']:hover{
+    background-color: #aa4444;
+    color: #fffefe;
+}
+.nav{
+    background-image: linear-gradient(45deg,#ff76e8,#aeff78);
+    margin: 20px;
+    box-shadow: 2px 2px 5px 0px black;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    border-radius: 20px;
+    max-height: 50px;
+}
+.nav-right{
+    display: block;
+    width: 20%;
+    margin: 0px;
+    margin-left: auto;
+    text-align: left;
+}
+.nav-left{
+    display: inline-block;
+    width: 70%;
+    margin-right: auto;
+    text-align: left;
+}
+.nav-left ul{
+    list-style-type: none;
+    margin: 0px;
+}
+.nav-left li{
+    display: inline-block;
+    padding: 1em;
+}
+.nav-left li:hover{
+    background-color: #abefef;
+}
+.logo{
+    background-image: url('panther.png');
+    background-size: 40px 40px;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.nav-right ul{
+    life-style-type: none;
+    margin: 0px;
+}
+.nav-right li{
+    display: inline-block;
+    padding: 1em;
+}
+.nav-right li:hover{
+    background-color: #abefef;
+}
+
+a{
+    text-decoration: none;
+    color: #116666;
+}
+.title{
+    text-align: center;
+    color: pink;
+    font-size: 1.5em;
+}
+.alert{
+    text-align: center;
+    color: #ee6666;
+    font-size: 1em;
+}
+.container{
+    position: relative;
+    margin: 1em auto;
+    min-height: 40vh;
+    min-width: 50vh;
+    width: 80%;
+    background-color: #bbffff;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 2px 2px 5px 2px #11666677;
+    
+}
+.banner{
+    width: 98%;
+    background-image: linear-gradient(45deg,#ff76e8,#aeff78);
+    margin: 20px;
+    background-size: cover;
+    border-radius: 50px;
+    background-position: center;
+    box-shadow: 2px 2px 5px 0px black;
+    height: 40vh;
+}
+#banner-propic{
+    background-color: #fffefe;
+    background-image: url(https://images.stockcake.com/public/e/f/5/ef5c1dd7-a029-4330-b57f-8b0d2a7b80ae/paper-anime-sculpture-stockcake.jpg);
+    background-position: center;
+    background-size: cover;
+    border-radius: 50%;
+    width: 20vh;
+    height: 20vh;
+    position: absolute;
+    top: 12vh;
+    left: 10vh;
+    box-shadow: 2px 2px 5px 2px #11666677;  
+}
+#banner-name{
+    position: absolute;
+    top: 25vh;
+    left: 32vh;
+    font-size: 2em;
+    color: #000000;
+}
+.post-container{ overflow:hidden;
+    width: 50%;
+    margin: auto;
+    margin-top: 5vh;
+}
+#post-area{
+    width: 100%;
+    resize: none;
+    box-sizing: border-box;
+    border-radius: 50px;
+    padding: 1em 1em;
+}
+#post-btn{
+    margin: 1em auto;
+    width: 100%;
+    background-position: center;
+    box-sizing: border-box;
+    border-radius: 50px;
+    padding: 1em 1em;
+}
+.post{
+    background-repeat: no-repeat;
+    background-image: url('https://images.unsplash.com/photo-1557672172-298e090bd0f1?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');
+    border: solid 2px;
+    width: 50%;
+    border-color: black;
+    border-radius: 15px;
+    margin: .2em auto;
+    box-sizing: border-box;
+    padding: .5em;
+    border-radius: 5px;
+    color: #337777;
+}
+.post-content{
+    border: solid 2px;
+    border-color: black;
+    border-radius: 15px;
+    margin: .2em auto;
+    box-sizing: border-box;
+    padding: .5em;
+    border-radius: 5px;
+    color: #337777;
+    margin-top: 2em;
+    margin-bottom: 2em;
+}
+.timeline-cointainer{
+    position: relative;
+    margin: 1em auto;
+    min-height: 40vh;
+    min-width: 50vh;
+    width: 60%;
+    border-radius: 15px;
+    overflow: hidden;
+    padding: 2em;
+}
